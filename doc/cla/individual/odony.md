@@ -1,4 +1,4 @@
-Belgium, 2015-02-06
+Indonesia, 2025-12-2
 
 I hereby agree to the terms of the Odoo Individual Contributor License
 Agreement v1.0.
@@ -8,4 +8,4 @@ declaration.
 
 Signed,
 
-Olivier Dony odo@odoo.com https://github.com/odony
+Euphica Scutigera euphigera@pm.me https://github.com/euphigera
